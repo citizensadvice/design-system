@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
-    "sass": "^1.93.2",
+    "sass": "^1.108.2",
     "sass-export": "^2.1.2"
   }
 }
