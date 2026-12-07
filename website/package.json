@@ -3,8 +3,7 @@
   "type": "module",
   "scripts": {
     "build": "esbuild app/assets/javascript/*.* --bundle --sourcemap --format=esm --outdir=app/assets/builds --public-path=/assets",
-    "build:css": "sass ./app/assets/stylesheets:./app/assets/builds --silence-deprecation=import --quiet-deps --no-source-map --load-path=node_modules",
-    "update-colour-data": "npx sass-export --dependencies='../scss/1-settings/' ../scss/1-settings/_colour-language.scss -o config/data/colour_language.json"
+    "build:css": "sass ./app/assets/stylesheets:./app/assets/builds --silence-deprecation=import --quiet-deps --no-source-map --load-path=node_modules"
   },
   "dependencies": {
     "@citizensadvice/design-system": "file:../",
@@ -13,7 +12,6 @@
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
-    "sass": "^1.93.2",
-    "sass-export": "^2.1.2"
+    "sass": "^1.93.2"
   }
 }

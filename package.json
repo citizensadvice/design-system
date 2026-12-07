@@ -23,7 +23,8 @@
     "lint:css": "stylelint \"./scss/**/*.scss\"",
     "lint:js": "oxlint",
     "lint": "npm run lint:js && npm run lint:css",
-    "test": "node --test ./node-test/*.test.js"
+    "test": "node --test ./node-test/*.test.js",
+    "sync-colour-data": "node ./scripts/colourLanguage.mjs"
   },
   "devDependencies": {
     "@inquirer/prompts": "^8.2.0",
