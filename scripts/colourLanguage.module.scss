@@ -1,0 +1,31 @@
+@use "../scss/1-settings/colour-language" as language;
+
+:export {
+  brand-primary: language.$cads-language__brand-primary;
+  brand-secondary: language.$cads-language__brand-secondary;
+  brand-primary-contrast: language.$cads-language__brand-primary-contrast;
+  brand-adviser: language.$cads-language__brand-adviser;
+  text-colour: language.$cads-language__text-colour;
+  secondary-text-colour: language.$cads-language__secondary-text-colour;
+  link-colour: language.$cads-language__link-colour;
+  link-hover-colour: language.$cads-language__link-hover-colour;
+  link-visited-colour: language.$cads-language__link-visited-colour;
+  link-active-colour: language.$cads-language__link-active-colour;
+  hover-background-colour: language.$cads-language__hover-background-colour;
+  focus-colour: language.$cads-language__focus-colour;
+  focus-border-colour: language.$cads-language__focus-border-colour;
+  focus-text-colour: language.$cads-language__focus-text-colour;
+  input-border-colour: language.$cads-language__input-border-colour;
+  border-colour: language.$cads-language__border-colour;
+  error-colour: language.$cads-language__error-colour;
+  primary-button-colour: language.$cads-language__primary-button-colour;
+  primary-button-text-colour: language.$cads-language__primary-button-text-colour;
+  primary-button-hover-colour: language.$cads-language__primary-button-hover-colour;
+  secondary-button-hover-colour: language.$cads-language__secondary-button-hover-colour;
+  tertiary-button-dark-hover-background-colour: language.$cads-language__tertiary-button-dark-hover-background-colour;
+  tertiary-button-dark-hover-colour: language.$cads-language__tertiary-button-dark-hover-colour;
+  tertiary-button-dark-hover-border-colour: language.$cads-language__tertiary-button-dark-hover-border-colour;
+  button-shadow-colour: language.$cads-language__button-shadow-colour;
+  warning-colour: language.$cads-language__warning-colour;
+  success-colour: language.$cads-language__success-colour;
+}

@@ -131,6 +131,11 @@ dev:
 dev-website:
     bin/dev
 
+# Sync colour_language.json for website
+[group('dev')]
+sync-colour-data:
+    npm run sync-colour-data
+
 # Run quick checks only
 [group('checks')]
 check-quick: lint test-package test-engine

@@ -24,10 +24,10 @@ class ColourTableComponent < ViewComponent::Base
 
       [
         tag.div do
-          swatch_for(colour[:compiledValue]) + description
+          swatch_for(colour) + description
         end,
         tag.code("$cads-language__#{colour_key}"),
-        tag.code(colour[:compiledValue])
+        tag.code(colour)
       ]
     end
   end
@@ -37,9 +37,7 @@ class ColourTableComponent < ViewComponent::Base
   end
 
   def colour_for(colour_key)
-    data[:variables].find do |variable|
-      variable[:name].include?(colour_key)
-    end
+    data[colour_key.to_sym]
   end
 
   def data
