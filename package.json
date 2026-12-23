@@ -26,7 +26,7 @@
     "test": "node --test ./node-test/*.test.js"
   },
   "devDependencies": {
-    "@inquirer/prompts": "^8.2.0",
+    "@inquirer/prompts": "^10.0.0",
     "oxlint": "^1.82.0",
     "prettier": "^3.2.5",
     "sass": "^1.69.0",
